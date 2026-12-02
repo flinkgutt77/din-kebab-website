@@ -18,6 +18,17 @@ export default function Hero() {
         marginBottom: '12px',
       }}>
         Din Kebab<br />og Pizza
+        <span style={{
+          display: 'block',
+          fontSize: '0.42em',
+          fontWeight: 700,
+          letterSpacing: '0.12em',
+          textTransform: 'uppercase',
+          marginTop: '10px',
+          color: 'rgba(255,255,255,0.92)',
+        }}>
+          på Lambertseter
+        </span>
       </h1>
       <p style={{ color: 'rgba(255,255,255,0.85)', fontSize: '16px', marginBottom: '32px' }}>
         Pizza · Kebab · Hamburger
